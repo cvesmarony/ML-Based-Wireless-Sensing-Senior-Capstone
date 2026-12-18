@@ -2,8 +2,8 @@ clear;
 
 % Adjust to match RX position
 x_lab = 13; % 0 to 15
-y_lab = 3; % 0 to 11
-orientation = 135; % 0, 45, 90, 135
+y_lab = 5; % 0 to 11
+orientation = 0; % 0, 45, 90, 135
 
 disp(string(x_lab) + " " + string(y_lab) + " " + string(orientation));
 
